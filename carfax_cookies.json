@@ -1,0 +1,292 @@
+[
+    {
+        "name": "_mkto_trk",
+        "value": "id:309-CZB-325&token:_mch-carfaxonline.com-dd043d5426bb4ef7e6da3647d07fe44",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1799388190.978145,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "demdex",
+        "value": "60730250039903042934608776125237272444",
+        "domain": ".demdex.net",
+        "path": "/",
+        "expires": 1780380184.754864,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "AMCVS_AAC63BC75245B47C0A490D4D%40AdobeOrg",
+        "value": "1",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "AMCV_AAC63BC75245B47C0A490D4D%40AdobeOrg",
+        "value": "179643557%7CMCIDTS%7C20427%7CMCMID%7C68879797698558233493757431988574524588%7CMCAAMLH-1765432984%7C7%7CMCAAMB-1765432984%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1764835384s%7CNONE%7CvVersion%7C5.5.0",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1799388184.305957,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "s_cc",
+        "value": "true",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "AMCVS_AAC63BC75245B47C0A490D4D%40AdobeOrg",
+        "value": "1",
+        "domain": ".carfax.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "s_ecid",
+        "value": "MCMID%7C41275114343919959940301022732341295059",
+        "domain": ".carfax.com",
+        "path": "/",
+        "expires": 1799388185.335658,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "AMCV_AAC63BC75245B47C0A490D4D%40AdobeOrg",
+        "value": "179643557%7CMCIDTS%7C20427%7CMCMID%7C41275114343919959940301022732341295059%7CMCAAMLH-1765432984%7C7%7CMCAAMB-1765432984%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1764835384s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C5.5.0",
+        "domain": ".carfax.com",
+        "path": "/",
+        "expires": 1799388184.834207,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "gpv_Page",
+        "value": "Login%20Main",
+        "domain": ".carfax.com",
+        "path": "/",
+        "expires": 1764829989,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "s_cc",
+        "value": "true",
+        "domain": ".carfax.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "did",
+        "value": "s%3Av0%3A6dd3d33d-83b0-4d5d-979a-a0474ace6d88%3Ad3592edd5ee09d2a95c799000142fd5c5650381d3ba1767e31a8c9509de30d77.WSAjZI3A3tuTj%2FXDuGYI1YrKfESpBCW7Od01564sbIc",
+        "domain": "auth.carfax.com",
+        "path": "/",
+        "expires": 1796385790.38894,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "did_compat",
+        "value": "s%3Av0%3A6dd3d33d-83b0-4d5d-979a-a0474ace6d88%3Ad3592edd5ee09d2a95c799000142fd5c5650381d3ba1767e31a8c9509de30d77.WSAjZI3A3tuTj%2FXDuGYI1YrKfESpBCW7Od01564sbIc",
+        "domain": "auth.carfax.com",
+        "path": "/",
+        "expires": 1796385790.389076,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "auth0",
+        "value": "s%3AY3mKqhEDwKRcKZJcfgOb3hWQVMxV_TlN.cWeMLzE6ySr3KW3OJmnSyj%2B86msmk8Kn6N0l8WESmUg",
+        "domain": "auth.carfax.com",
+        "path": "/",
+        "expires": 1767420190.74703,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "auth0_compat",
+        "value": "s%3AY3mKqhEDwKRcKZJcfgOb3hWQVMxV_TlN.cWeMLzE6ySr3KW3OJmnSyj%2B86msmk8Kn6N0l8WESmUg",
+        "domain": "auth.carfax.com",
+        "path": "/",
+        "expires": 1767420190.747116,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "trwv.uid",
+        "value": "carfaxonline-1764828184403-b18708cd%3A1",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1799388190.951146,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "trwsa.sid",
+        "value": "carfaxonline-1764828184405-1d5acb56%3A2",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1764829990,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "datadome",
+        "value": "x~fpa5RZV5FryDX_YgR2cS5NZuyLcR4Osu8K64aQo~g_VUP1hTn1f~6gF~ddys0VqpkoWgVmZ~P9fhmXuks3WGVTsPRDtG~CFfAcTPgFVguh70LnOe1KJMEXfPl7Qqeo",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1796364191.074343,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "_legacy_auth0.u0ERZlg3gng09tmcfxmz3YesyFWWmloM.is.authenticated",
+        "value": "true",
+        "domain": "www.carfaxonline.com",
+        "path": "/",
+        "expires": 1764914591,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "auth0.u0ERZlg3gng09tmcfxmz3YesyFWWmloM.is.authenticated",
+        "value": "true",
+        "domain": "www.carfaxonline.com",
+        "path": "/",
+        "expires": 1764914591,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "QSI_HistorySession",
+        "value": "https%3A%2F%2Fwww.carfaxonline.com%2F~1764828191370",
+        "domain": "www.carfaxonline.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "gpv_Page",
+        "value": "dealer%20home%20-%20logged%20in",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1764829991,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "_cs_c",
+        "value": "0",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1798992191,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_cs_cvars",
+        "value": "%7B%221%22%3A%5B%22page%20name%22%2C%22Dealer%20Home%20-%20Logged%20in%22%5D%2C%222%22%3A%5B%22site%20section%22%2C%22Carfax%20Online%22%5D%2C%223%22%3A%5B%22user%20dealer%20ids%22%2C%226XZGS4ZHBL%7C930853333%22%5D%2C%225%22%3A%5B%22user%20type%22%2C%22DU%7CDEALER%7CCUSTOMER%22%5D%7D",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_cs_id",
+        "value": "e81531e1-f1fc-a073-8fc3-03df88eff627.1764828191.1.1764828191.1764828191.1741241909.1798992191713.1.x",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1798992191,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_cs_s",
+        "value": "1.5.U.9.1764829991722",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1764829991,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_cs_cvars___67376",
+        "value": "%7B%221%22%3A%5B%22page%20name%22%2C%22Dealer%20Home%20-%20Logged%20in%22%5D%2C%222%22%3A%5B%22site%20section%22%2C%22Carfax%20Online%22%5D%2C%223%22%3A%5B%22user%20dealer%20ids%22%2C%226XZGS4ZHBL%7C930853333%22%5D%2C%225%22%3A%5B%22user%20type%22%2C%22DU%7CDEALER%7CCUSTOMER%22%5D%7D",
+        "domain": ".csxd.contentsquare.net",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_cs_id___67376",
+        "value": "e81531e1-f1fc-a073-8fc3-03df88eff627.1764828191.1.1764828191.1764828191.1741241909.1798992191713.1.x",
+        "domain": ".csxd.contentsquare.net",
+        "path": "/",
+        "expires": 1798992191,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "_cs_s___67376",
+        "value": "1.5.U.9.1764829991722",
+        "domain": ".csxd.contentsquare.net",
+        "path": "/",
+        "expires": 1764829991,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "OptanonConsent",
+        "value": "isGpcEnabled=0&datestamp=Thu+Dec+04+2025+01%3A03%3A11+GMT-0500+(Eastern+Standard+Time)&version=202508.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=bb6256ff-ac49-4fbf-9c76-0bdcc00826ce&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.carfaxonline.com%2F&groups=C0001%3A1%2CC0002%3A1%2CBG111%3A1%2CC0003%3A1%2CC0004%3A1",
+        "domain": ".carfaxonline.com",
+        "path": "/",
+        "expires": 1796364191,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    }
+]

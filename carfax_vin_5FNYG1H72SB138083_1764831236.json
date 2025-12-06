@@ -1,0 +1,131 @@
+{
+  "vin": "5FNYG1H72SB138083",
+  "url": "https://www.carfaxonline.com/vhr/5FNYG1H72SB138083",
+  "title": "",
+  "success": true,
+  "timestamp": "2025-12-04T01:53:56.359514",
+  "page_text": "Oops! CAR FOX encountered an unexpected error.\nHere are some steps you can take to help:\n1 Refresh this page in your browser\n2 Navigate to the Home Page\n3 Log out and back in again\n\nIf the problem persists, please contact your account representative or call CARFAX at (855) 845-5733",
+  "network_responses": [
+    {
+      "url": "https://rtp-static.marketo.com/rtp/libs/jqueryui/1.13.2/jquery-custom-ui.min.js",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.0501583
+    },
+    {
+      "url": "https://www.carfaxonline.com/static/apps/cfo/static/apps/cfo/Carfox_Bubble@2xba87750265d699adda89.png",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.0531027
+    },
+    {
+      "url": "https://abrtp2.marketo.com/gw1/trw?aid=carfaxonline&trwv.uid=carfaxonline-1764828184403-b18708cd&trwv.vc=2&trwsa.sid=carfaxonline-1764831227987-1d84206f&trwsb.cpv=2&ctzo=-05:00&uri=https%3A%2F%2Fwww.carfaxonline.com%2Fvhr%2F5FNYG1H72SB138083&ma=id%3A309-CZB-325%26token%3A_mch-carfaxonline.com-dd043d5426bb4ef7e6da3647d07fe44&pm=&viewedTypes=&rts=1764831232044",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.098424
+    },
+    {
+      "url": "https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAQW-a1kznXcsASFl5Hw==&cid=gMfmIQcmhd5CoTub1s1RbSO9tlm4BHucgnBKsku7mq5HyZePy0wIewpE10m49BVCDHFDkxSubP4ZbNb~rj0gfoRMJqP5pu0U03cDXJPBik0BmA0e7SVBiKsD8uxKfmtg&referer=http%3A%2F%2Fdealers.carfax.com%2Fapi%2Fvhr%2F5FNYG1H72SB138083&hash=F41B65A147534F8AA2026D0448DD7E&t=fe&s=50802&e=6c2b9f2befbb819acd3e37160e9d35a730fd0b835f92a08925f0093c59fbe7f86f5776a0c8b1040dc7d27a4eb797906e&b=2173477&dm=jd",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.1106985
+    },
+    {
+      "url": "https://abrtp2.marketo.com/gw1/msg?a=2&sid=carfaxonline-1764831227987-1d84206f&aid=carfaxonline&ma=id%3A309-CZB-325%26token%3A_mch-carfaxonline.com-dd043d5426bb4ef7e6da3647d07fe44&viewedTypes=&0.20945868080502716&rts=1764831232097",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.1541386
+    },
+    {
+      "url": "https://abrtp2.marketo.com/gw1/msg?a=2&sid=carfaxonline-1764831227987-1d84206f&aid=carfaxonline&ma=id%3A309-CZB-325%26token%3A_mch-carfaxonline.com-dd043d5426bb4ef7e6da3647d07fe44&viewedTypes=&0.2714569483957452&rts=1764831232097",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.1543014
+    },
+    {
+      "url": "https://static.captcha-delivery.com/captcha/assets/tpl/6dc485c0c428c35b53577b146dc6f9179f55ef9ad41b327a2a179998839364bf/index.css",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.2311087
+    },
+    {
+      "url": "https://static.captcha-delivery.com/common/fonts/roboto/font-face.css",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.2313962
+    },
+    {
+      "url": "https://dd.prod.captcha-delivery.com/image/2025-12-04/0ceb31e45368a22d9094958c2fd723ec.jpg",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.2316124
+    },
+    {
+      "url": "https://dd.prod.captcha-delivery.com/image/2025-12-04/0ceb31e45368a22d9094958c2fd723ec.frag.png",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.23177
+    },
+    {
+      "url": "https://static.captcha-delivery.com/common/fonts/roboto/roboto.woff2",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.5019765
+    },
+    {
+      "url": "blob:https://geo.captcha-delivery.com/3075c8ae-9658-4843-8e18-705e4f366bfb",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.6298857
+    },
+    {
+      "url": "https://js-agent.newrelic.com/nr-spa-1.261.2.min.js",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.706347
+    },
+    {
+      "url": "https://zn4pfyr76qx7a4aip-carfax.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_4PFyR76QX7a4Aip",
+      "status": 304,
+      "method": "GET",
+      "timestamp": 1764831232.7247608
+    },
+    {
+      "url": "https://siteintercept.qualtrics.com/dxjsmodule/10.7aea34b0491dd894cc3b.chunk.js?Q_CLIENTVERSION=2.39.0&Q_CLIENTTYPE=web&Q_BRANDID=www.carfaxonline.com",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.7264764
+    },
+    {
+      "url": "https://siteintercept.qualtrics.com/dxjsmodule/11.c2e75a52515479d0a5cc.chunk.js?Q_CLIENTVERSION=2.39.0&Q_CLIENTTYPE=web&Q_BRANDID=www.carfaxonline.com",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.726706
+    },
+    {
+      "url": "https://bam.nr-data.net/1/NRBR-591a1bd6fa3dcdd0f4f?a=101097129&sa=1&v=1.261.2&t=Unnamed%20Transaction&rst=903&ck=0&s=0&ref=https://www.carfaxonline.com/vhr/5FNYG1H72SB138083&ptid=710e692ed7372305&af=err,spa,xhr,stn,ins&be=78&fe=821&dc=27&perf=%7B%22timing%22:%7B%22of%22:1764831231805,%22n%22:0,%22u%22:85,%22ue%22:85,%22f%22:1,%22dn%22:1,%22dne%22:1,%22c%22:1,%22s%22:1,%22ce%22:1,%22rq%22:2,%22rp%22:79,%22rpe%22:80,%22di%22:93,%22ds%22:105,%22de%22:105,%22dc%22:894,%22l%22:894,%22le%22:899%7D,%22navigation%22:%7B%7D%7D&fp=236&fcp=244",
+      "status": 200,
+      "method": "POST",
+      "timestamp": 1764831232.7607489
+    },
+    {
+      "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_4PFyR76QX7a4Aip&Q_CLIENTVERSION=2.39.0&Q_CLIENTTYPE=web",
+      "status": 200,
+      "method": "POST",
+      "timestamp": 1764831232.7692003
+    },
+    {
+      "url": "https://abrtp2.marketo.com/gw1/ga/sgm?sid=carfaxonline-1764831227987-1d84206f&1764831232703",
+      "status": 200,
+      "method": "GET",
+      "timestamp": 1764831232.7696133
+    },
+    {
+      "url": "https://bam.nr-data.net/events/1/NRBR-591a1bd6fa3dcdd0f4f?a=101097129&sa=1&v=1.261.2&t=Unnamed%20Transaction&rst=966&ck=0&s=0&ref=https://www.carfaxonline.com/vhr/5FNYG1H72SB138083&ptid=710e692ed7372305",
+      "status": 200,
+      "method": "POST",
+      "timestamp": 1764831232.8277466
+    }
+  ],
+  "html_saved": "carfax_vin_5FNYG1H72SB138083_1764831236.html"
+}

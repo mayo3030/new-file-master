@@ -1,0 +1,233 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" lang="en-us"><head><script type="text/javascript" async="" src="//munchkin.marketo.net/164/munchkin.js"></script><script async="" type="text/javascript" src="//abrtp2-cdn.marketo.com/rtp-api/v1/rtp.js?aid=carfaxonline"></script><script async="" src="https://dd.carfaxonline.com/tags.js"></script><meta name="description" content="Sign in to manage your dealer account and access exclusive CARFAX tools and resources."><meta name="keywords" content="CARFAX, car, auto, automobile, Vehicle, Vehicle History, Vehicle History Report, VHR, Accident, Dealer"><meta name="author" content="CARFAX, Inc."><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#3777bc"><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><script>(function dataDomeInit() {
+        const hostname = window.location.hostname.toLowerCase();
+        const isStaging = hostname.includes("beta") || hostname.includes("staging") || hostname.includes("localhost");
+        const apiSubdomain = isStaging ? "stagingdealers" : "dealers";
+        const helixDomain = isStaging ? "helix-staging.carfax.com" : "helix.carfax.com";
+        window.ddjskey = "F41B65A147534F8AA2026D0448DD7E";
+        window.ddoptions = {
+          ajaxListenerPath: [`https://${apiSubdomain}.carfax.com/api/`, `https://${helixDomain}/search/v2/`],
+          overrideAbortFetch: false,
+          sessionByHeader: true,
+          abortAsyncOnChallengeDisplay: false,
+        };
+        const jsTagDomain = hostname.includes("carfaxonline.com") ? "dd.carfaxonline.com" : "dd.carfax.com";
+        const jsTag = document.createElement("script");
+        jsTag.async = true;
+        jsTag.src = `https://${jsTagDomain}/tags.js`;
+        document.head.insertBefore(jsTag, document.head.firstChild);
+      })();</script><script>var digitalData = {
+        page: {
+          pageInfo: {
+            pageName: "Carfax Online",
+            destinationURL: "/",
+            referringURL: "",
+          },
+          category: {
+            primaryCategory: "",
+            subCategory: "",
+          },
+        },
+        user: {},
+        version: "1.0",
+      };</script><script>(() => {
+        // munchkin script
+        var didInit = false;
+        function initMunchkin() {
+          if (didInit === false) {
+            didInit = true;
+            Munchkin.init("309-CZB-325");
+          }
+        }
+        var s = document.createElement("script");
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = "//munchkin.marketo.net/munchkin.js";
+        s.onreadystatechange = () => {
+          if (this.readyState == "complete" || this.readyState == "loaded") {
+            initMunchkin();
+          }
+        };
+        s.onload = initMunchkin;
+        document.getElementsByTagName("head")[0].appendChild(s);
+      })();</script><script type="text/javascript" async="" src="//munchkin.marketo.net/munchkin.js"></script><script>((c, h, a, f, i, e) => {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        c[a].a = i;
+        c[a].e = e;
+        var g = h.createElement("script");
+        g.async = true;
+        g.type = "text/javascript";
+        g.src = f + "?aid=" + i;
+        var b = h.getElementsByTagName("script")[0];
+        b.parentNode.insertBefore(g, b);
+      })(window, document, "rtp", "//abrtp2-cdn.marketo.com/rtp-api/v1/rtp.js", "carfaxonline");
+      rtp("send", "view");
+      rtp("get", "campaign", true);</script><style>#ie11 {
+        display: none;
+      }
+      .ie-message-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .bars-header {
+        height: 64px;
+        width: 100%;
+        box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.25);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding-left: 64px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: white;
+      }
+      #ie-carfax-logo {
+        width: 150px;
+      }
+      #ie-carfax-bubble {
+        margin-top: 135px;
+        margin-bottom: 16px;
+        height: 274px;
+        width: 274px;
+      }
+      .ie11-message-header-text {
+        color: #212121;
+        font-family: Roboto;
+        font-size: 32px;
+        line-height: 40px;
+        font-weight: bold;
+        text-align: center;
+        margin: 32px;
+      }
+      .ie11-message-paragraph-text {
+        color: #212121;
+        font-family: Roboto;
+        font-size: 18px;
+        line-height: 24px;
+        text-align: center;
+        margin: 16px;
+      }
+      .ie11-message-anchor {
+        color: #1976d2;
+      }</style><script>(function () {
+        var g = function (e, h, f, g) {
+          this.get = function (a) {
+            for (var a = a + "=", c = document.cookie.split(";"), b = 0, e = c.length; b < e; b++) {
+              for (var d = c[b]; " " == d.charAt(0); ) d = d.substring(1, d.length);
+              if (0 == d.indexOf(a)) return d.substring(a.length, d.length);
+            }
+            return null;
+          };
+          this.set = function (a, c) {
+            var b = "",
+              b = new Date();
+            b.setTime(b.getTime() + 6048e5);
+            b = "; expires=" + b.toGMTString();
+            document.cookie = a + "=" + c + b + "; path=/; ";
+          };
+          this.check = function () {
+            var a = this.get(f);
+            if (a) a = a.split(":");
+            else if (100 != e)
+              "v" == h && (e = Math.random() >= e / 100 ? 0 : 100), (a = [h, e, 0]), this.set(f, a.join(":"));
+            else return !0;
+            var c = a[1];
+            if (100 == c) return !0;
+            switch (a[0]) {
+              case "v":
+                return !1;
+              case "r":
+                return (c = a[2] % Math.floor(100 / c)), a[2]++, this.set(f, a.join(":")), !c;
+            }
+            return !0;
+          };
+          this.go = function () {
+            if (this.check()) {
+              var a = document.createElement("script");
+              a.type = "text/javascript";
+              a.src = g;
+              document.body && document.body.appendChild(a);
+            }
+          };
+          this.start = function () {
+            var t = this;
+            "complete" !== document.readyState
+              ? window.addEventListener
+                ? window.addEventListener(
+                    "load",
+                    function () {
+                      t.go();
+                    },
+                    !1
+                  )
+                : window.attachEvent &&
+                  window.attachEvent("onload", function () {
+                    t.go();
+                  })
+              : t.go();
+          };
+        };
+        try {
+          new g(
+            100,
+            "r",
+            "QSI_S_ZN_4PFyR76QX7a4Aip",
+            "https://zn4pfyr76qx7a4aip-carfax.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_4PFyR76QX7a4Aip"
+          ).start();
+        } catch (i) {}
+      })();</script><script id="adobe-script-879872491" type="application/javascript" src="https://assets.adobedtm.com/e411bba434ab/b53a7b9bd39b/launch-bf6536a7cb10.min.js" async=""></script><link rel="stylesheet" type="text/css" href="/static/apps/cfo/static/apps/cfo/2413.e2f86aa4010204eea2b3.css"><script src="https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js" async=""></script><meta name="viewport" content="width=device-width, initial-scale=1.0"><link type="text/css" href="https://rtp-static.marketo.com/rtp/libs/jquery-ui-insightera-custom-1.9.6.css" rel="stylesheet"><script charset="utf-8" src="https://siteintercept.qualtrics.com/dxjsmodule/10.7aea34b0491dd894cc3b.chunk.js?Q_CLIENTVERSION=2.39.0&amp;Q_CLIENTTYPE=web&amp;Q_BRANDID=www.carfaxonline.com"></script><script charset="utf-8" src="https://siteintercept.qualtrics.com/dxjsmodule/11.c2e75a52515479d0a5cc.chunk.js?Q_CLIENTVERSION=2.39.0&amp;Q_CLIENTTYPE=web&amp;Q_BRANDID=www.carfaxonline.com"></script></head><body class="enableMobile desktop"><div id="ZN_4PFyR76QX7a4Aip"></div><script defer="defer" src="/static/apps/cfo/7b6f24e789e5d179033c.runtime~main.js?cfc0a4489e49e4d97a62"></script><script defer="defer" src="/static/apps/cfo/0704db0430069aa0a9c3.9504.js?cfc0a4489e49e4d97a62"></script><script defer="defer" src="/static/apps/cfo/51bf0db5f7c9cf9cc04f.main.js?cfc0a4489e49e4d97a62"></script><link href="/static/apps/cfo/static/apps/cfo/main.248d302ffba5c77b3566.css?cfc0a4489e49e4d97a62" rel="stylesheet"><div id="app"><div id="app-child"><div class="errorBoundary-gCORI"><img src="/static/apps/cfo/static/apps/cfo/Carfox_Bubble@2xba87750265d699adda89.png" alt="Carfox bubble"><h1>Oops! CAR FOX encountered an unexpected error.</h1><h2>Here are some steps you can take to help:</h2><div><ol><li><span class="listNumber-IBQpR">1</span> Refresh this page in your browser</li><li><span class="listNumber-IBQpR">2</span> <a href="/">Navigate to the Home Page</a></li><li><span class="listNumber-IBQpR">3</span> Log out and back in again</li></ol></div><p>If the problem persists, please contact your account representative or call CARFAX at <a href="tel:+18558455733"><b>(855) 845-5733</b></a></p></div></div></div><script>const isIE11 = navigator.userAgent.indexOf("Trident") > -1;
+      if (isIE11) {
+        document.getElementById("ie11").style.display = "flex";
+        document.getElementById("app").style.display = "none";
+        document.getElementById("ie-carfax-logo").src = "./static/apps/cfo/cfxlogo.svg";
+        document.getElementById("ie-carfax-bubble").src = "./static/apps/cfo/circlefox.png";
+      } else {
+        document.getElementById("ie11").remove();
+      }</script><noscript>Please enable JavaScript to view carfaxonline.com</noscript><script>_satellite["_runScript1"](function(event, target, Promise) {
+(function() {
+  // Ensure dataLayer exists
+  window.dataLayer = window.dataLayer || [];
+
+  var eventsToTrack = ['vhr_icr_link_clicked', 'vhr_viewed'];
+
+  // Keep reference to original push
+  var originalPush = window.dataLayer.push;
+
+  window.dataLayer.push = function() {
+    var args = Array.prototype.slice.call(arguments);
+    args.forEach(function(item) {
+      if (
+        item &&
+        typeof item === 'object' &&
+        item.event &&
+        item.carfax_data &&
+        item.carfax_data.track &&
+        eventsToTrack.includes(item.event)
+      ) {
+        _satellite.track(item.event, item);
+      }
+    });
+    return originalPush.apply(window.dataLayer, args);
+  };
+
+  // Replay any pre-existing events in the dataLayer
+  window.dataLayer.forEach(function(item) {
+    if (
+      item &&
+      typeof item === 'object' &&
+      item.event &&
+      item.carfax_data &&
+      item.carfax_data.track &&
+      eventsToTrack.includes(item.event)
+    ) {
+      _satellite.track(item.event, item);
+    }
+  });
+})();
+});</script><style id="ddStyleCaptchaBody1764831232033"> html, body { margin: 0 !important; padding:0 !important; } body { height: 100vh !important; overflow: hidden; -webkit-transform: scale(1) !important; -moz-transform: scale(1) !important; transform: scale(1) !important; } </style><div id="ddChallengeContainer1764831232033" style="height:100vh;width:100%;position:fixed;top:0;left:0;z-index:2147483647;background-color:#ffffff;"><iframe src="https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAQW-a1kznXcsASFl5Hw==&amp;cid=gMfmIQcmhd5CoTub1s1RbSO9tlm4BHucgnBKsku7mq5HyZePy0wIewpE10m49BVCDHFDkxSubP4ZbNb~rj0gfoRMJqP5pu0U03cDXJPBik0BmA0e7SVBiKsD8uxKfmtg&amp;referer=http%3A%2F%2Fdealers.carfax.com%2Fapi%2Fvhr%2F5FNYG1H72SB138083&amp;hash=F41B65A147534F8AA2026D0448DD7E&amp;t=fe&amp;s=50802&amp;e=6c2b9f2befbb819acd3e37160e9d35a730fd0b835f92a08925f0093c59fbe7f86f5776a0c8b1040dc7d27a4eb797906e&amp;b=2173477&amp;dm=jd" title="Verification system" id="ddChallengeBody1764831232033" width="100%" height="100%" sandbox="allow-scripts allow-same-origin allow-forms" allow="accelerometer; gyroscope; magnetometer" frameborder="0" border="0" scrolling="yes" style="height:100vh;"></iframe></div><script type="text/javascript" src="https://zn4pfyr76qx7a4aip-carfax.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_4PFyR76QX7a4Aip"></script></body></html>

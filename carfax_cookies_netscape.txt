@@ -1,0 +1,35 @@
+# Netscape HTTP Cookie File
+
+# https://curl.haxx.se/rfc/cookie_spec.html
+
+# This is a generated file! Do not edit.
+
+
+
+.carfaxonline.com	TRUE	/	FALSE	1799386747	_mkto_trk	id:309-CZB-325&token:_mch-carfaxonline.com-2fa0f079375c6d033fa6a23af991d25b
+
+.carfaxonline.com	TRUE	/	FALSE	0	AMCVS_AAC63BC75245B47C0A490D4D%40AdobeOrg	1
+
+.carfaxonline.com	TRUE	/	FALSE	0	s_cc	true
+
+.carfaxonline.com	TRUE	/	TRUE	1798975479	_cs_c	0
+
+www.carfaxonline.com	FALSE	/	TRUE	1764897884	_legacy_auth0.u0ERZlg3gng09tmcfxmz3YesyFWWmloM.is.authenticated	true
+
+www.carfaxonline.com	FALSE	/	TRUE	1764897884	auth0.u0ERZlg3gng09tmcfxmz3YesyFWWmloM.is.authenticated	true
+
+.carfaxonline.com	TRUE	/	TRUE	0	_cs_cvars	%7B%221%22%3A%5B%22page%20name%22%2C%22Dealer%20Home%20-%20Logged%20in%22%5D%2C%222%22%3A%5B%22site%20section%22%2C%22Carfax%20Online%22%5D%2C%223%22%3A%5B%22user%20dealer%20ids%22%2C%226XZGS4ZHBL%7C930853333%22%5D%2C%225%22%3A%5B%22user%20type%22%2C%22DU%7CDEALER%7CCUSTOMER%22%5D%7D
+
+.carfaxonline.com	TRUE	/	FALSE	1799382896	AMCV_AAC63BC75245B47C0A490D4D%40AdobeOrg	179643557%7CMCIDTS%7C20427%7CMCMID%7C31618191776057439982829950786162934924%7CMCAAMLH-1765427695%7C7%7CMCAAMB-1765427695%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1764830095s%7CNONE%7CvVersion%7C5.5.0
+
+.carfaxonline.com	TRUE	/	FALSE	1796362713	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Dec+04+2025+00%3A38%3A33+GMT-0500+(Eastern+Standard+Time)&version=202508.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=f20ab086-1e7f-41b0-9fdc-13bef3a50323&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CBG111%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+
+.carfaxonline.com	TRUE	/	FALSE	1798990713	cto_bundle	_fTC3V8lMkJPQkF2TzFWVEEwODFyQ2t5RG1nTTF5ZFAxNlJzc0oxMDhxTUlXeE9abEElMkY2SWlHdlhXMXJZJTJGT1llQ2NVTzVJMk82YzZlR1pSbGpzYzFYRm1tdjV2ck5kc2ZwJTJCSHl5eVR4YkpxVG1EQ2tlNExHTmVVRnhEV09tUllYUkNzUkpkWEpmMWs0V1Vyc0VoRURHM0lxRDBCbFlxYldsT3A2dndrNlgzQ2w2dlI2Rk5rWVJQcHZQVWdEaFUxQldsSkZRcVpUJTJGZ2lPSUdUYWpnWHZMYXI3QnAlMkJBJTNEJTNE
+
+.carfaxonline.com	TRUE	/	TRUE	1796362759	datadome	YPKQY8keywCKAF5gqUVV6fCEX480a0D7aeyAZZGMy4qQ_Yad2eVjuRwVJ39ZnU6kZ1QiCsaga8NDoo_Y~4Wj_YIPNUS8glXZxSRT5XqAa~IunMmUb59FRvofvVktiThb
+
+.carfaxonline.com	TRUE	/	FALSE	1764828723	gpv_Page	dealer%20home%20-%20logged%20in
+
+.carfaxonline.com	TRUE	/	TRUE	1798975479	_cs_id	1ba26865-42fe-a44b-abd1-56577e3703b8.1764811479.3.1764826921.1764826712.1741241909.1798975479057.1.x
+
+.carfaxonline.com	TRUE	/	TRUE	1764828751	_cs_s	3.0.U.9.1764828751254
